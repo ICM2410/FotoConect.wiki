@@ -39,8 +39,7 @@ La forma de interacción y Comunicación de nuestra aplicación será:
 
 La seguridad y Privacidad de nuestra aplicación se basa en:
 
-•	Se han implementarán rigurosas medidas de seguridad, incluyendo opciones de acceso a través de huella digital o Face ID, para 
-asegurar la privacidad y la confidencialidad de los usuarios, la aplicación se rige como un escaparate técnico, desarrollada con la potente herramienta de Android Studio, respaldada por bibliotecas y frameworks de vanguardia.
+•	Se han implementarán rigurosas medidas de seguridad, incluyendo opciones de acceso a través de huella digital o Face ID, para asegurar la privacidad y la confidencialidad de los usuarios, la aplicación se rige como un escaparate técnico, desarrollada con la potente herramienta de Android Studio, respaldada por bibliotecas y frameworks de vanguardia.
 
 
 
