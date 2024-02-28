@@ -48,3 +48,10 @@ Criterios de aceptación:
 La aplicación debe enviar notificaciones personalizadas recordando al usuario la hora específica para subir una foto.
 Los usuarios deben tener la opción de confirmar o posponer la tarea en el momento del recordatorio.
 En caso de que la foto no se suba en el momento indicado, la aplicación debe proporcionar una opción para subirla más tarde, etiquetándola como "subido tarde".
+
+### Historia usuario 8.
+* Como usuario, quiero poder observar la ubicación de mis amigos en tiempo real y precisa, para estar al tanto de los lugares donde estén y que sea algo divertido.
+
+Criterios de aceptación:
+La aplicación debe permitir mostrar un mapa ya sea satelital o normal en el cuál se observe la ubicación en tiempo real de mis amigos.
+Las ubicaciones de mis amigos se deben actualizar cada cierto tiempo para más precisión.
