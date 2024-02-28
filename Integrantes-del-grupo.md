@@ -12,7 +12,7 @@ Tengo 22 años de edad, hago doble carrera, estudio ingeniería de sistemas y ad
 ![Captura de pantalla 2024-02-27 a la(s) 8 00 16 p  m  Chico](https://github.com/ICM2410/FotoConect/assets/124116182/de4d3ff6-39b2-4d34-9e9f-9f41b9f8859d)
 
 
-Tengo 22 años, estudio ingeniería de sistemas y me gusta..
+Tengo 22 años, estudio ingeniería de sistemas y me gusta leer artículos enciclopédicos y aprender cada día mas.
 
 
 ***
