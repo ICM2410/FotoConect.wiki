@@ -55,27 +55,25 @@ Implementar una funcionalidad de mensajes privados además del chat grupal.
 Notificar a los usuarios cuando reciban nuevos mensajes.
 
 ### Historia usuario 9. 
-Como usuario, quiero poder recuperar mi contraseña en caso de olvidarla para asegurar el acceso a mi cuenta.
-
-Criterios de aceptación:
-Proveer un método seguro y eficiente para la recuperación de contraseñas.
-Enviar un enlace de restablecimiento de contraseña al correo electrónico registrado.
-
-### Historia usuario 10. 
 Como usuario, quiero buscar y añadir amigos en la aplicación para conectar con más personas de la comunidad.
 
 Criterios de aceptación:
 Facilitar una función de búsqueda para encontrar otros usuarios por nombre o intereses.
 Permitir enviar y aceptar solicitudes de amistad para expandir mi red.
 
-### Historia usuario 11.
-Como usuario que la app permita el acceso mediante verificación de huella digital
+### Historia usuario 10.
+Como usuario quiero que la app permita el acceso mediante verificación de huella digital
 
 Criterios de aceptación: 
 Para que pueda ingresar de manera segura y rápida sin necesidad de recordar contraseñas.
 
-### Historia usuario 12.
-Como usuario que la aplicación me solicite permisos para acceder a mi ubicación, cámara y contactos
+### Historia usuario 11.
+Como usuario quiero que la aplicación me solicite permisos para acceder a mi ubicación, cámara y contactos
 
 Criterios de aceptación:
 Para poder utilizar todas las funcionalidades de la app, incluyendo compartir mi ubicación, tomar fotos y seleccionar contactos desde mi agenda.
+
+### Historia de usuario 12.
+Como Usuario quiero recibir notificaciones cada vez que llegue un nuevo mensaje Para poder estar al tanto de la comunicación sin necesidad de revisar constantemente la app
+
+Criterios de aceptación: Para poder utilizar todas las funcionalidades de la app,
