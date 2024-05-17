@@ -68,13 +68,13 @@ Criterios de aceptación:
 Facilitar una función de búsqueda para encontrar otros usuarios por nombre o intereses.
 Permitir enviar y aceptar solicitudes de amistad para expandir mi red.
 
-###Historia usuario 11
+### Historia usuario 11.
 Como usuario que la app permita el acceso mediante verificación de huella digital
 
 Criterios de aceptación: 
 Para que pueda ingresar de manera segura y rápida sin necesidad de recordar contraseñas.
 
-###Historia usuario 12
+### Historia usuario 12.
 Como usuario que la aplicación me solicite permisos para acceder a mi ubicación, cámara y contactos
 
 Criterios de aceptación:
